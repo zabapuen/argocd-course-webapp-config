@@ -8,7 +8,7 @@ image:
   repository: zabapuen/argocd-course-webapp
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: 5926736eb4e43ae75a351e61a030b1e85a92e0d0
+  tag: be1a629f711a3e0b57812314e9117cf583a8726e
 
 imagePullSecrets: []
 nameOverride: ""
